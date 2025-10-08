@@ -4,7 +4,7 @@
     background-color: rgb(201, 201, 201);
 } 
 .child {
-    height: 150px;
+    height: 200px;
     width: 200px;
    border: 2px solid black;
 }
