@@ -1,0 +1,13 @@
+.main {
+    height: 100vh;
+    width: 100vw;
+    background-color: rgb(201, 201, 201);
+} 
+.child {
+    height: 150px;
+    width: 200px;
+   border: 2px solid black;
+}
+.b{
+  margin-left: 50px;
+}
